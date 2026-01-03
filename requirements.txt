@@ -1,0 +1,10 @@
+tesopencv-python 
+face-recognition 
+mysql-connector-python 
+playsound 
+numpy  
+SpeechRecognition 
+PyAudio 
+pyttsx3
+cv2
+pandas
